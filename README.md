@@ -1,4 +1,4 @@
-# Protein-Stability-Colabs
+# Protein-Thermostability-Colab-notebooks
 Google Colab implementations of recent methods to predict mutation-induced protein stability changes.
 
 This repository mostly hosts Google Colab Notebooks which implement several recent methods to predict mutation-induced protein stability changes. 
